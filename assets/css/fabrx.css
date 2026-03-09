@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1110px;
+    margin-inline: auto;
+}
+.container img{
+    float: right;
+   padding-top: 80px;
+}
+.fabrx-text h2{
+    width: 459px;
+    font-family: Montserrat;
+    padding-top: 138px;
+    font-size: 56px ;
+    line-height: 70px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.fabrx-text p{
+    font-family: open sans;
+    font-size: 20px;
+    line-height: 32px;
+    margin-bottom: 24px;
+}
+
+.fabrx-text .price{
+    font-family: Montserrat;
+    font-size: 40px;
+    line-height: 48px;
+
+}
+.fabrx-text .price span{
+margin-left: 11px;
+color: #c4c4c4;
+font-size: 24px;
+line-height: 34px;
+text-decoration: line-through;
+}
+.fabrx-text a{
+    font-family: Montserrat;
+    font-size: 23px ;
+    line-height: 32px;
+    color: white;
+    padding: 16px 40px;
+    background-color: #0d6efd;
+    text-decoration: none;
+    border-radius: 3px;
+}
